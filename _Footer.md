@@ -6,9 +6,9 @@
 
 #name   action 
 _________________________________  
-sun's up   for *morning greeting*  
-sun down   for *evening greeting*  
-lights out for *saying good night*  
+sun's up  _for_ *morning greeting*  
+sun down   _for_ *evening greeting*  
+lights out _for_ *saying good night*  
 ***
 ***
 ***  
